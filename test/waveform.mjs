@@ -49,7 +49,19 @@ const wav = join(dir, "tone.wav");
 execFileSync(ffmpegPath(), ["-v", "error", "-y", "-f", "lavfi", "-i", "sine=frequency=440:duration=2", "-f", "lavfi", "-i",
   "anullsrc=r=44100:cl=mono:d=1", "-filter_complex", "[0:a]volume=0.5,aresample=44100[a];[a][1:a]concat=n=2:v=0:a=1", wav]);
 const body = readFileSync(wav);
+/* an m4a keeps its index at the end unless told otherwise: read only by asking for ranges */
+const m4a = join(dir, "tone.m4a");
+execFileSync(ffmpegPath(), ["-v", "error", "-y", "-f", "lavfi", "-i", "anoisesrc=d=60:a=0.5", "-c:a", "aac", "-b:a", "192k", m4a]);
+const late = readFileSync(m4a);
+let ranges = 0;
 const srv = createServer((req, res) => {
+  if (req.url === "/late.m4a") {
+    const from = Number(/^bytes=(\d+)-/.exec(req.headers.range ?? "")?.[1] ?? 0);
+    if (from) ranges += 1;
+    res.writeHead(206, { "content-type": "audio/mp4", "accept-ranges": "bytes", "content-length": late.length - from,
+                         "content-range": `bytes ${from}-${late.length - 1}/${late.length}` });
+    res.end(late.subarray(from)); return;
+  }
   if (req.url === "/kept.wav" ? req.headers["x-key"] !== "k" : req.url !== "/tone.wav") { res.writeHead(404); res.end(); return; }
   res.writeHead(200, { "content-type": "audio/wav" }); res.end(body);
 }).listen(0, "127.0.0.1");
@@ -57,6 +69,10 @@ await new Promise((r) => srv.once("listening", r));
 const at = `http://127.0.0.1:${srv.address().port}`;
 check("made from a recording's address as it streams: two seconds of tone, then a second of quiet, as the core made them",
   [...await makePeaks(`${at}/tone.wav`)], [...Array(20).fill(16), ...Array(10).fill(0)]);
+check("an address with a host name is read as one with a number",
+  await makePeaks(`${at.replace("127.0.0.1", "localhost")}/tone.wav`).then((w) => w.length, (e) => e.message), 30);
+check("a file with its index at the end is read whole, from the place it asks for",
+  [Math.round((await makePeaks(`${at}/late.m4a`)).length / 10), ranges > 0], [60, true]);
 check("a recording behind a key is read with it, and not without",
   [(await makePeaks(`${at}/kept.wav`, { "x-key": "k" })).length, await makePeaks(`${at}/kept.wav`).then(() => "made", () => "refused")], [30, "refused"]);
 check("an address that does not answer with sound is an error, not an empty waveform",
