@@ -1,0 +1,3024 @@
+{
+ "traits": {
+  "traits": [
+   {
+    "slug": "dramatic",
+    "name": "Dramatic conversation",
+    "short": "Dramatic",
+    "color": "#5AA9FF",
+    "definition": ""
+   },
+   {
+    "slug": "wry",
+    "name": "Wry on screen",
+    "short": "Wry",
+    "color": "#EBCB62",
+    "definition": ""
+   }
+  ]
+ },
+ "contents": {
+  "clipvideo01": {
+   "detail": {
+    "external_id": "clipvideo01",
+    "title": "A stored recording",
+    "published_at": "2026-09-01T00:00:00Z",
+    "extent": 118,
+    "extent_shown": "1:58",
+    "action": {
+     "label": "Watch",
+     "position": "0:00",
+     "href": "https://www.youtube.com/watch?v=clipvideo01",
+     "external": true,
+     "provider": "YouTube"
+    },
+    "chapters": [],
+    "frame_interval_s": 4,
+    "link_at": "https://www.youtube.com/watch?v=clipvideo01&t={t}s",
+    "cover": "http://127.0.0.1:8831/media/cover.jpg?of=clipvideo01"
+   },
+   "moments": {
+    "external_id": "clipvideo01",
+    "status": "ready",
+    "moments": [
+     {
+      "ref": "clipvideo01@20",
+      "trait": "dramatic",
+      "start": 20,
+      "end": 30,
+      "heat": 5,
+      "why": "The strongest one.",
+      "quote": "First quote.",
+      "who": "Dee",
+      "signals": [
+       "said"
+      ],
+      "learned": false,
+      "version": 1
+     },
+     {
+      "ref": "clipvideo01@50",
+      "trait": "wry",
+      "start": 50,
+      "end": 58,
+      "heat": 3,
+      "why": "The weak one.",
+      "quote": "Second quote.",
+      "who": "Elena",
+      "signals": [
+       "picture"
+      ],
+      "learned": false,
+      "version": 1
+     },
+     {
+      "ref": "clipvideo01@80",
+      "trait": "dramatic",
+      "start": 80,
+      "end": 90,
+      "heat": 4,
+      "why": "The late one.",
+      "quote": "Third quote.",
+      "who": "Dee",
+      "signals": [
+       "said"
+      ],
+      "learned": false,
+      "version": 1
+     }
+    ]
+   },
+   "recording": true
+  },
+  "embedonly01": {
+   "detail": {
+    "external_id": "embedonly01",
+    "title": "Only on YouTube",
+    "published_at": "2026-09-01T00:00:00Z",
+    "extent": 118,
+    "extent_shown": "1:58",
+    "action": {
+     "label": "Watch",
+     "position": "0:00",
+     "href": "https://www.youtube.com/watch?v=embedonly01",
+     "external": true,
+     "provider": "YouTube"
+    },
+    "chapters": [],
+    "frame_interval_s": 5,
+    "link_at": "https://www.youtube.com/watch?v=embedonly01&t={t}s",
+    "cover": "http://127.0.0.1:8831/media/page.html?of=embedonly01"
+   },
+   "moments": {
+    "external_id": "embedonly01",
+    "status": "ready",
+    "moments": [
+     {
+      "ref": "embedonly01@20",
+      "trait": "dramatic",
+      "start": 20,
+      "end": 30,
+      "heat": 5,
+      "why": "The strongest one.",
+      "quote": "First quote.",
+      "who": "Dee",
+      "signals": [
+       "said"
+      ],
+      "learned": false,
+      "version": 1
+     },
+     {
+      "ref": "embedonly01@50",
+      "trait": "wry",
+      "start": 50,
+      "end": 58,
+      "heat": 3,
+      "why": "The weak one.",
+      "quote": "Second quote.",
+      "who": "Elena",
+      "signals": [
+       "picture"
+      ],
+      "learned": false,
+      "version": 1
+     },
+     {
+      "ref": "embedonly01@80",
+      "trait": "dramatic",
+      "start": 80,
+      "end": 90,
+      "heat": 4,
+      "why": "The late one.",
+      "quote": "Third quote.",
+      "who": "Dee",
+      "signals": [
+       "said"
+      ],
+      "learned": false,
+      "version": 1
+     }
+    ]
+   },
+   "recording": false
+  },
+  "storedonly01": {
+   "detail": {
+    "external_id": "storedonly01",
+    "title": "Stored, not on YouTube",
+    "published_at": "2026-09-01T00:00:00Z",
+    "extent": 118,
+    "extent_shown": "1:58",
+    "action": {
+     "label": "Watch",
+     "position": "0:00",
+     "href": "https://example.org/watch/storedonly01",
+     "external": true,
+     "provider": "Example"
+    },
+    "chapters": [],
+    "frame_interval_s": 5,
+    "link_at": "https://example.org/watch/storedonly01?at={t}",
+    "cover": null
+   },
+   "moments": {
+    "external_id": "storedonly01",
+    "status": "ready",
+    "moments": [
+     {
+      "ref": "storedonly01@20",
+      "trait": "dramatic",
+      "start": 20,
+      "end": 30,
+      "heat": 5,
+      "why": "The strongest one.",
+      "quote": "First quote.",
+      "who": "Dee",
+      "signals": [
+       "said"
+      ],
+      "learned": false,
+      "version": 1
+     },
+     {
+      "ref": "storedonly01@50",
+      "trait": "wry",
+      "start": 50,
+      "end": 58,
+      "heat": 3,
+      "why": "The weak one.",
+      "quote": "Second quote.",
+      "who": "Elena",
+      "signals": [
+       "picture"
+      ],
+      "learned": false,
+      "version": 1
+     },
+     {
+      "ref": "storedonly01@80",
+      "trait": "dramatic",
+      "start": 80,
+      "end": 90,
+      "heat": 4,
+      "why": "The late one.",
+      "quote": "Third quote.",
+      "who": "Dee",
+      "signals": [
+       "said"
+      ],
+      "learned": false,
+      "version": 1
+     }
+    ]
+   },
+   "recording": true
+  },
+  "readon01": {
+   "detail": {
+    "external_id": "readon01",
+    "title": "A transcript read on",
+    "published_at": "2026-09-01T00:00:00Z",
+    "extent": 1800,
+    "extent_shown": "1:58",
+    "action": {
+     "label": "Watch",
+     "position": "0:00",
+     "href": "https://www.youtube.com/watch?v=clipvideo01",
+     "external": true,
+     "provider": "YouTube"
+    },
+    "chapters": [],
+    "frame_interval_s": 5,
+    "link_at": "https://www.youtube.com/watch?v=clipvideo01&t={t}s",
+    "cover": "http://127.0.0.1:8831/media/cover.jpg?of=readon01"
+   },
+   "moments": {
+    "external_id": "readon01",
+    "status": "ready",
+    "moments": [
+     {
+      "ref": "readon01@20",
+      "trait": "dramatic",
+      "start": 20,
+      "end": 30,
+      "heat": 5,
+      "why": "The strongest one.",
+      "quote": "First quote.",
+      "who": "Dee",
+      "signals": [
+       "said"
+      ],
+      "learned": false,
+      "version": 1
+     },
+     {
+      "ref": "readon01@50",
+      "trait": "wry",
+      "start": 50,
+      "end": 58,
+      "heat": 3,
+      "why": "The weak one.",
+      "quote": "Second quote.",
+      "who": "Elena",
+      "signals": [
+       "picture"
+      ],
+      "learned": false,
+      "version": 1
+     },
+     {
+      "ref": "readon01@80",
+      "trait": "dramatic",
+      "start": 80,
+      "end": 90,
+      "heat": 4,
+      "why": "The late one.",
+      "quote": "Third quote.",
+      "who": "Dee",
+      "signals": [
+       "said"
+      ],
+      "learned": false,
+      "version": 1
+     }
+    ]
+   },
+   "recording": true,
+   "lines": [
+    {
+     "t": 0,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "0:00",
+     "text": "Line said at 0:00."
+    },
+    {
+     "t": 5,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "0:05",
+     "text": "Line said at 0:05."
+    },
+    {
+     "t": 10,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "0:10",
+     "text": "Line said at 0:10."
+    },
+    {
+     "t": 15,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "0:15",
+     "text": "Line said at 0:15."
+    },
+    {
+     "t": 20,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "0:20",
+     "text": "Line said at 0:20."
+    },
+    {
+     "t": 25,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "0:25",
+     "text": "Line said at 0:25."
+    },
+    {
+     "t": 30,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "0:30",
+     "text": "Line said at 0:30."
+    },
+    {
+     "t": 35,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "0:35",
+     "text": "Line said at 0:35."
+    },
+    {
+     "t": 40,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "0:40",
+     "text": "Line said at 0:40."
+    },
+    {
+     "t": 45,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "0:45",
+     "text": "Line said at 0:45."
+    },
+    {
+     "t": 50,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "0:50",
+     "text": "Line said at 0:50."
+    },
+    {
+     "t": 55,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "0:55",
+     "text": "Line said at 0:55."
+    },
+    {
+     "t": 60,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "1:00",
+     "text": "Line said at 1:00."
+    },
+    {
+     "t": 65,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "1:05",
+     "text": "Line said at 1:05."
+    },
+    {
+     "t": 70,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "1:10",
+     "text": "Line said at 1:10."
+    },
+    {
+     "t": 75,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "1:15",
+     "text": "Line said at 1:15."
+    },
+    {
+     "t": 80,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "1:20",
+     "text": "Line said at 1:20."
+    },
+    {
+     "t": 85,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "1:25",
+     "text": "Line said at 1:25."
+    },
+    {
+     "t": 90,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "1:30",
+     "text": "Line said at 1:30."
+    },
+    {
+     "t": 95,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "1:35",
+     "text": "Line said at 1:35."
+    },
+    {
+     "t": 100,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "1:40",
+     "text": "Line said at 1:40."
+    },
+    {
+     "t": 105,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "1:45",
+     "text": "Line said at 1:45."
+    },
+    {
+     "t": 110,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "1:50",
+     "text": "Line said at 1:50."
+    },
+    {
+     "t": 115,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "1:55",
+     "text": "Line said at 1:55."
+    },
+    {
+     "t": 120,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "2:00",
+     "text": "Line said at 2:00."
+    },
+    {
+     "t": 125,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "2:05",
+     "text": "Line said at 2:05."
+    },
+    {
+     "t": 130,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "2:10",
+     "text": "Line said at 2:10."
+    },
+    {
+     "t": 135,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "2:15",
+     "text": "Line said at 2:15."
+    },
+    {
+     "t": 140,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "2:20",
+     "text": "Line said at 2:20."
+    },
+    {
+     "t": 145,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "2:25",
+     "text": "Line said at 2:25."
+    },
+    {
+     "t": 150,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "2:30",
+     "text": "Line said at 2:30."
+    },
+    {
+     "t": 155,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "2:35",
+     "text": "Line said at 2:35."
+    },
+    {
+     "t": 160,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "2:40",
+     "text": "Line said at 2:40."
+    },
+    {
+     "t": 165,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "2:45",
+     "text": "Line said at 2:45."
+    },
+    {
+     "t": 170,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "2:50",
+     "text": "Line said at 2:50."
+    },
+    {
+     "t": 175,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "2:55",
+     "text": "Line said at 2:55."
+    },
+    {
+     "t": 180,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "3:00",
+     "text": "Line said at 3:00."
+    },
+    {
+     "t": 185,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "3:05",
+     "text": "Line said at 3:05."
+    },
+    {
+     "t": 190,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "3:10",
+     "text": "Line said at 3:10."
+    },
+    {
+     "t": 195,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "3:15",
+     "text": "Line said at 3:15."
+    },
+    {
+     "t": 200,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "3:20",
+     "text": "Line said at 3:20."
+    },
+    {
+     "t": 205,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "3:25",
+     "text": "Line said at 3:25."
+    },
+    {
+     "t": 210,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "3:30",
+     "text": "Line said at 3:30."
+    },
+    {
+     "t": 215,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "3:35",
+     "text": "Line said at 3:35."
+    },
+    {
+     "t": 220,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "3:40",
+     "text": "Line said at 3:40."
+    },
+    {
+     "t": 225,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "3:45",
+     "text": "Line said at 3:45."
+    },
+    {
+     "t": 230,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "3:50",
+     "text": "Line said at 3:50."
+    },
+    {
+     "t": 235,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "3:55",
+     "text": "Line said at 3:55."
+    },
+    {
+     "t": 240,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "4:00",
+     "text": "Line said at 4:00."
+    },
+    {
+     "t": 245,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "4:05",
+     "text": "Line said at 4:05."
+    },
+    {
+     "t": 250,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "4:10",
+     "text": "Line said at 4:10."
+    },
+    {
+     "t": 255,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "4:15",
+     "text": "Line said at 4:15."
+    },
+    {
+     "t": 260,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "4:20",
+     "text": "Line said at 4:20."
+    },
+    {
+     "t": 265,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "4:25",
+     "text": "Line said at 4:25."
+    },
+    {
+     "t": 270,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "4:30",
+     "text": "Line said at 4:30."
+    },
+    {
+     "t": 275,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "4:35",
+     "text": "Line said at 4:35."
+    },
+    {
+     "t": 280,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "4:40",
+     "text": "Line said at 4:40."
+    },
+    {
+     "t": 285,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "4:45",
+     "text": "Line said at 4:45."
+    },
+    {
+     "t": 290,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "4:50",
+     "text": "Line said at 4:50."
+    },
+    {
+     "t": 295,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "4:55",
+     "text": "Line said at 4:55."
+    },
+    {
+     "t": 300,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "5:00",
+     "text": "Line said at 5:00."
+    },
+    {
+     "t": 305,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "5:05",
+     "text": "Line said at 5:05."
+    },
+    {
+     "t": 310,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "5:10",
+     "text": "Line said at 5:10."
+    },
+    {
+     "t": 315,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "5:15",
+     "text": "Line said at 5:15."
+    },
+    {
+     "t": 320,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "5:20",
+     "text": "Line said at 5:20."
+    },
+    {
+     "t": 325,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "5:25",
+     "text": "Line said at 5:25."
+    },
+    {
+     "t": 330,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "5:30",
+     "text": "Line said at 5:30."
+    },
+    {
+     "t": 335,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "5:35",
+     "text": "Line said at 5:35."
+    },
+    {
+     "t": 340,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "5:40",
+     "text": "Line said at 5:40."
+    },
+    {
+     "t": 345,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "5:45",
+     "text": "Line said at 5:45."
+    },
+    {
+     "t": 350,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "5:50",
+     "text": "Line said at 5:50."
+    },
+    {
+     "t": 355,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "5:55",
+     "text": "Line said at 5:55."
+    },
+    {
+     "t": 360,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "6:00",
+     "text": "Line said at 6:00."
+    },
+    {
+     "t": 365,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "6:05",
+     "text": "Line said at 6:05."
+    },
+    {
+     "t": 370,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "6:10",
+     "text": "Line said at 6:10."
+    },
+    {
+     "t": 375,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "6:15",
+     "text": "Line said at 6:15."
+    },
+    {
+     "t": 380,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "6:20",
+     "text": "Line said at 6:20."
+    },
+    {
+     "t": 385,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "6:25",
+     "text": "Line said at 6:25."
+    },
+    {
+     "t": 390,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "6:30",
+     "text": "Line said at 6:30."
+    },
+    {
+     "t": 395,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "6:35",
+     "text": "Line said at 6:35."
+    },
+    {
+     "t": 400,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "6:40",
+     "text": "Line said at 6:40."
+    },
+    {
+     "t": 405,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "6:45",
+     "text": "Line said at 6:45."
+    },
+    {
+     "t": 410,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "6:50",
+     "text": "Line said at 6:50."
+    },
+    {
+     "t": 415,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "6:55",
+     "text": "Line said at 6:55."
+    },
+    {
+     "t": 420,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "7:00",
+     "text": "Line said at 7:00."
+    },
+    {
+     "t": 425,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "7:05",
+     "text": "Line said at 7:05."
+    },
+    {
+     "t": 430,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "7:10",
+     "text": "Line said at 7:10."
+    },
+    {
+     "t": 435,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "7:15",
+     "text": "Line said at 7:15."
+    },
+    {
+     "t": 440,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "7:20",
+     "text": "Line said at 7:20."
+    },
+    {
+     "t": 445,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "7:25",
+     "text": "Line said at 7:25."
+    },
+    {
+     "t": 450,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "7:30",
+     "text": "Line said at 7:30."
+    },
+    {
+     "t": 455,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "7:35",
+     "text": "Line said at 7:35."
+    },
+    {
+     "t": 460,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "7:40",
+     "text": "Line said at 7:40."
+    },
+    {
+     "t": 465,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "7:45",
+     "text": "Line said at 7:45."
+    },
+    {
+     "t": 470,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "7:50",
+     "text": "Line said at 7:50."
+    },
+    {
+     "t": 475,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "7:55",
+     "text": "Line said at 7:55."
+    },
+    {
+     "t": 480,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "8:00",
+     "text": "Line said at 8:00."
+    },
+    {
+     "t": 485,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "8:05",
+     "text": "Line said at 8:05."
+    },
+    {
+     "t": 490,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "8:10",
+     "text": "Line said at 8:10."
+    },
+    {
+     "t": 495,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "8:15",
+     "text": "Line said at 8:15."
+    },
+    {
+     "t": 500,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "8:20",
+     "text": "Line said at 8:20."
+    },
+    {
+     "t": 505,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "8:25",
+     "text": "Line said at 8:25."
+    },
+    {
+     "t": 510,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "8:30",
+     "text": "Line said at 8:30."
+    },
+    {
+     "t": 515,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "8:35",
+     "text": "Line said at 8:35."
+    },
+    {
+     "t": 520,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "8:40",
+     "text": "Line said at 8:40."
+    },
+    {
+     "t": 525,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "8:45",
+     "text": "Line said at 8:45."
+    },
+    {
+     "t": 530,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "8:50",
+     "text": "Line said at 8:50."
+    },
+    {
+     "t": 535,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "8:55",
+     "text": "Line said at 8:55."
+    },
+    {
+     "t": 540,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "9:00",
+     "text": "Line said at 9:00."
+    },
+    {
+     "t": 545,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "9:05",
+     "text": "Line said at 9:05."
+    },
+    {
+     "t": 550,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "9:10",
+     "text": "Line said at 9:10."
+    },
+    {
+     "t": 555,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "9:15",
+     "text": "Line said at 9:15."
+    },
+    {
+     "t": 560,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "9:20",
+     "text": "Line said at 9:20."
+    },
+    {
+     "t": 565,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "9:25",
+     "text": "Line said at 9:25."
+    },
+    {
+     "t": 570,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "9:30",
+     "text": "Line said at 9:30."
+    },
+    {
+     "t": 575,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "9:35",
+     "text": "Line said at 9:35."
+    },
+    {
+     "t": 580,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "9:40",
+     "text": "Line said at 9:40."
+    },
+    {
+     "t": 585,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "9:45",
+     "text": "Line said at 9:45."
+    },
+    {
+     "t": 590,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "9:50",
+     "text": "Line said at 9:50."
+    },
+    {
+     "t": 595,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "9:55",
+     "text": "Line said at 9:55."
+    },
+    {
+     "t": 600,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "10:00",
+     "text": "Line said at 10:00."
+    },
+    {
+     "t": 605,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "10:05",
+     "text": "Line said at 10:05."
+    },
+    {
+     "t": 610,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "10:10",
+     "text": "Line said at 10:10."
+    },
+    {
+     "t": 615,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "10:15",
+     "text": "Line said at 10:15."
+    },
+    {
+     "t": 620,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "10:20",
+     "text": "Line said at 10:20."
+    },
+    {
+     "t": 625,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "10:25",
+     "text": "Line said at 10:25."
+    },
+    {
+     "t": 630,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "10:30",
+     "text": "Line said at 10:30."
+    },
+    {
+     "t": 635,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "10:35",
+     "text": "Line said at 10:35."
+    },
+    {
+     "t": 640,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "10:40",
+     "text": "Line said at 10:40."
+    },
+    {
+     "t": 645,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "10:45",
+     "text": "Line said at 10:45."
+    },
+    {
+     "t": 650,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "10:50",
+     "text": "Line said at 10:50."
+    },
+    {
+     "t": 655,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "10:55",
+     "text": "Line said at 10:55."
+    },
+    {
+     "t": 660,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "11:00",
+     "text": "Line said at 11:00."
+    },
+    {
+     "t": 665,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "11:05",
+     "text": "Line said at 11:05."
+    },
+    {
+     "t": 670,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "11:10",
+     "text": "Line said at 11:10."
+    },
+    {
+     "t": 675,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "11:15",
+     "text": "Line said at 11:15."
+    },
+    {
+     "t": 680,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "11:20",
+     "text": "Line said at 11:20."
+    },
+    {
+     "t": 685,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "11:25",
+     "text": "Line said at 11:25."
+    },
+    {
+     "t": 690,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "11:30",
+     "text": "Line said at 11:30."
+    },
+    {
+     "t": 695,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "11:35",
+     "text": "Line said at 11:35."
+    },
+    {
+     "t": 700,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "11:40",
+     "text": "Line said at 11:40."
+    },
+    {
+     "t": 705,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "11:45",
+     "text": "Line said at 11:45."
+    },
+    {
+     "t": 710,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "11:50",
+     "text": "Line said at 11:50."
+    },
+    {
+     "t": 715,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "11:55",
+     "text": "Line said at 11:55."
+    },
+    {
+     "t": 720,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "12:00",
+     "text": "Line said at 12:00."
+    },
+    {
+     "t": 725,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "12:05",
+     "text": "Line said at 12:05."
+    },
+    {
+     "t": 730,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "12:10",
+     "text": "Line said at 12:10."
+    },
+    {
+     "t": 735,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "12:15",
+     "text": "Line said at 12:15."
+    },
+    {
+     "t": 740,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "12:20",
+     "text": "Line said at 12:20."
+    },
+    {
+     "t": 745,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "12:25",
+     "text": "Line said at 12:25."
+    },
+    {
+     "t": 750,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "12:30",
+     "text": "Line said at 12:30."
+    },
+    {
+     "t": 755,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "12:35",
+     "text": "Line said at 12:35."
+    },
+    {
+     "t": 760,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "12:40",
+     "text": "Line said at 12:40."
+    },
+    {
+     "t": 765,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "12:45",
+     "text": "Line said at 12:45."
+    },
+    {
+     "t": 770,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "12:50",
+     "text": "Line said at 12:50."
+    },
+    {
+     "t": 775,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "12:55",
+     "text": "Line said at 12:55."
+    },
+    {
+     "t": 780,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "13:00",
+     "text": "Line said at 13:00."
+    },
+    {
+     "t": 785,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "13:05",
+     "text": "Line said at 13:05."
+    },
+    {
+     "t": 790,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "13:10",
+     "text": "Line said at 13:10."
+    },
+    {
+     "t": 795,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "13:15",
+     "text": "Line said at 13:15."
+    },
+    {
+     "t": 800,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "13:20",
+     "text": "Line said at 13:20."
+    },
+    {
+     "t": 805,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "13:25",
+     "text": "Line said at 13:25."
+    },
+    {
+     "t": 810,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "13:30",
+     "text": "Line said at 13:30."
+    },
+    {
+     "t": 815,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "13:35",
+     "text": "Line said at 13:35."
+    },
+    {
+     "t": 820,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "13:40",
+     "text": "Line said at 13:40."
+    },
+    {
+     "t": 825,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "13:45",
+     "text": "Line said at 13:45."
+    },
+    {
+     "t": 830,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "13:50",
+     "text": "Line said at 13:50."
+    },
+    {
+     "t": 835,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "13:55",
+     "text": "Line said at 13:55."
+    },
+    {
+     "t": 840,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "14:00",
+     "text": "Line said at 14:00."
+    },
+    {
+     "t": 845,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "14:05",
+     "text": "Line said at 14:05."
+    },
+    {
+     "t": 850,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "14:10",
+     "text": "Line said at 14:10."
+    },
+    {
+     "t": 855,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "14:15",
+     "text": "Line said at 14:15."
+    },
+    {
+     "t": 860,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "14:20",
+     "text": "Line said at 14:20."
+    },
+    {
+     "t": 865,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "14:25",
+     "text": "Line said at 14:25."
+    },
+    {
+     "t": 870,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "14:30",
+     "text": "Line said at 14:30."
+    },
+    {
+     "t": 875,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "14:35",
+     "text": "Line said at 14:35."
+    },
+    {
+     "t": 880,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "14:40",
+     "text": "Line said at 14:40."
+    },
+    {
+     "t": 885,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "14:45",
+     "text": "Line said at 14:45."
+    },
+    {
+     "t": 890,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "14:50",
+     "text": "Line said at 14:50."
+    },
+    {
+     "t": 895,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "14:55",
+     "text": "Line said at 14:55."
+    },
+    {
+     "t": 900,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "15:00",
+     "text": "Line said at 15:00."
+    },
+    {
+     "t": 905,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "15:05",
+     "text": "Line said at 15:05."
+    },
+    {
+     "t": 910,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "15:10",
+     "text": "Line said at 15:10."
+    },
+    {
+     "t": 915,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "15:15",
+     "text": "Line said at 15:15."
+    },
+    {
+     "t": 920,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "15:20",
+     "text": "Line said at 15:20."
+    },
+    {
+     "t": 925,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "15:25",
+     "text": "Line said at 15:25."
+    },
+    {
+     "t": 930,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "15:30",
+     "text": "Line said at 15:30."
+    },
+    {
+     "t": 935,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "15:35",
+     "text": "Line said at 15:35."
+    },
+    {
+     "t": 940,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "15:40",
+     "text": "Line said at 15:40."
+    },
+    {
+     "t": 945,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "15:45",
+     "text": "Line said at 15:45."
+    },
+    {
+     "t": 950,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "15:50",
+     "text": "Line said at 15:50."
+    },
+    {
+     "t": 955,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "15:55",
+     "text": "Line said at 15:55."
+    },
+    {
+     "t": 960,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "16:00",
+     "text": "Line said at 16:00."
+    },
+    {
+     "t": 965,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "16:05",
+     "text": "Line said at 16:05."
+    },
+    {
+     "t": 970,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "16:10",
+     "text": "Line said at 16:10."
+    },
+    {
+     "t": 975,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "16:15",
+     "text": "Line said at 16:15."
+    },
+    {
+     "t": 980,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "16:20",
+     "text": "Line said at 16:20."
+    },
+    {
+     "t": 985,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "16:25",
+     "text": "Line said at 16:25."
+    },
+    {
+     "t": 990,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "16:30",
+     "text": "Line said at 16:30."
+    },
+    {
+     "t": 995,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "16:35",
+     "text": "Line said at 16:35."
+    },
+    {
+     "t": 1000,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "16:40",
+     "text": "Line said at 16:40."
+    },
+    {
+     "t": 1005,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "16:45",
+     "text": "Line said at 16:45."
+    },
+    {
+     "t": 1010,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "16:50",
+     "text": "Line said at 16:50."
+    },
+    {
+     "t": 1015,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "16:55",
+     "text": "Line said at 16:55."
+    },
+    {
+     "t": 1020,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "17:00",
+     "text": "Line said at 17:00."
+    },
+    {
+     "t": 1025,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "17:05",
+     "text": "Line said at 17:05."
+    },
+    {
+     "t": 1030,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "17:10",
+     "text": "Line said at 17:10."
+    },
+    {
+     "t": 1035,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "17:15",
+     "text": "Line said at 17:15."
+    },
+    {
+     "t": 1040,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "17:20",
+     "text": "Line said at 17:20."
+    },
+    {
+     "t": 1045,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "17:25",
+     "text": "Line said at 17:25."
+    },
+    {
+     "t": 1050,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "17:30",
+     "text": "Line said at 17:30."
+    },
+    {
+     "t": 1055,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "17:35",
+     "text": "Line said at 17:35."
+    },
+    {
+     "t": 1060,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "17:40",
+     "text": "Line said at 17:40."
+    },
+    {
+     "t": 1065,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "17:45",
+     "text": "Line said at 17:45."
+    },
+    {
+     "t": 1070,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "17:50",
+     "text": "Line said at 17:50."
+    },
+    {
+     "t": 1075,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "17:55",
+     "text": "Line said at 17:55."
+    },
+    {
+     "t": 1080,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "18:00",
+     "text": "Line said at 18:00."
+    },
+    {
+     "t": 1085,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "18:05",
+     "text": "Line said at 18:05."
+    },
+    {
+     "t": 1090,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "18:10",
+     "text": "Line said at 18:10."
+    },
+    {
+     "t": 1095,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "18:15",
+     "text": "Line said at 18:15."
+    },
+    {
+     "t": 1100,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "18:20",
+     "text": "Line said at 18:20."
+    },
+    {
+     "t": 1105,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "18:25",
+     "text": "Line said at 18:25."
+    },
+    {
+     "t": 1110,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "18:30",
+     "text": "Line said at 18:30."
+    },
+    {
+     "t": 1115,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "18:35",
+     "text": "Line said at 18:35."
+    },
+    {
+     "t": 1120,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "18:40",
+     "text": "Line said at 18:40."
+    },
+    {
+     "t": 1125,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "18:45",
+     "text": "Line said at 18:45."
+    },
+    {
+     "t": 1130,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "18:50",
+     "text": "Line said at 18:50."
+    },
+    {
+     "t": 1135,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "18:55",
+     "text": "Line said at 18:55."
+    },
+    {
+     "t": 1140,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "19:00",
+     "text": "Line said at 19:00."
+    },
+    {
+     "t": 1145,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "19:05",
+     "text": "Line said at 19:05."
+    },
+    {
+     "t": 1150,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "19:10",
+     "text": "Line said at 19:10."
+    },
+    {
+     "t": 1155,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "19:15",
+     "text": "Line said at 19:15."
+    },
+    {
+     "t": 1160,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "19:20",
+     "text": "Line said at 19:20."
+    },
+    {
+     "t": 1165,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "19:25",
+     "text": "Line said at 19:25."
+    },
+    {
+     "t": 1170,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "19:30",
+     "text": "Line said at 19:30."
+    },
+    {
+     "t": 1175,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "19:35",
+     "text": "Line said at 19:35."
+    },
+    {
+     "t": 1180,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "19:40",
+     "text": "Line said at 19:40."
+    },
+    {
+     "t": 1185,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "19:45",
+     "text": "Line said at 19:45."
+    },
+    {
+     "t": 1190,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "19:50",
+     "text": "Line said at 19:50."
+    },
+    {
+     "t": 1195,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "19:55",
+     "text": "Line said at 19:55."
+    },
+    {
+     "t": 1200,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "20:00",
+     "text": "Line said at 20:00."
+    },
+    {
+     "t": 1205,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "20:05",
+     "text": "Line said at 20:05."
+    },
+    {
+     "t": 1210,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "20:10",
+     "text": "Line said at 20:10."
+    },
+    {
+     "t": 1215,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "20:15",
+     "text": "Line said at 20:15."
+    },
+    {
+     "t": 1220,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "20:20",
+     "text": "Line said at 20:20."
+    },
+    {
+     "t": 1225,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "20:25",
+     "text": "Line said at 20:25."
+    },
+    {
+     "t": 1230,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "20:30",
+     "text": "Line said at 20:30."
+    },
+    {
+     "t": 1235,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "20:35",
+     "text": "Line said at 20:35."
+    },
+    {
+     "t": 1240,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "20:40",
+     "text": "Line said at 20:40."
+    },
+    {
+     "t": 1245,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "20:45",
+     "text": "Line said at 20:45."
+    },
+    {
+     "t": 1250,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "20:50",
+     "text": "Line said at 20:50."
+    },
+    {
+     "t": 1255,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "20:55",
+     "text": "Line said at 20:55."
+    },
+    {
+     "t": 1260,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "21:00",
+     "text": "Line said at 21:00."
+    },
+    {
+     "t": 1265,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "21:05",
+     "text": "Line said at 21:05."
+    },
+    {
+     "t": 1270,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "21:10",
+     "text": "Line said at 21:10."
+    },
+    {
+     "t": 1275,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "21:15",
+     "text": "Line said at 21:15."
+    },
+    {
+     "t": 1280,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "21:20",
+     "text": "Line said at 21:20."
+    },
+    {
+     "t": 1285,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "21:25",
+     "text": "Line said at 21:25."
+    },
+    {
+     "t": 1290,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "21:30",
+     "text": "Line said at 21:30."
+    },
+    {
+     "t": 1295,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "21:35",
+     "text": "Line said at 21:35."
+    },
+    {
+     "t": 1300,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "21:40",
+     "text": "Line said at 21:40."
+    },
+    {
+     "t": 1305,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "21:45",
+     "text": "Line said at 21:45."
+    },
+    {
+     "t": 1310,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "21:50",
+     "text": "Line said at 21:50."
+    },
+    {
+     "t": 1315,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "21:55",
+     "text": "Line said at 21:55."
+    },
+    {
+     "t": 1320,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "22:00",
+     "text": "Line said at 22:00."
+    },
+    {
+     "t": 1325,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "22:05",
+     "text": "Line said at 22:05."
+    },
+    {
+     "t": 1330,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "22:10",
+     "text": "Line said at 22:10."
+    },
+    {
+     "t": 1335,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "22:15",
+     "text": "Line said at 22:15."
+    },
+    {
+     "t": 1340,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "22:20",
+     "text": "Line said at 22:20."
+    },
+    {
+     "t": 1345,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "22:25",
+     "text": "Line said at 22:25."
+    },
+    {
+     "t": 1350,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "22:30",
+     "text": "Line said at 22:30."
+    },
+    {
+     "t": 1355,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "22:35",
+     "text": "Line said at 22:35."
+    },
+    {
+     "t": 1360,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "22:40",
+     "text": "Line said at 22:40."
+    },
+    {
+     "t": 1365,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "22:45",
+     "text": "Line said at 22:45."
+    },
+    {
+     "t": 1370,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "22:50",
+     "text": "Line said at 22:50."
+    },
+    {
+     "t": 1375,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "22:55",
+     "text": "Line said at 22:55."
+    },
+    {
+     "t": 1380,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "23:00",
+     "text": "Line said at 23:00."
+    },
+    {
+     "t": 1385,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "23:05",
+     "text": "Line said at 23:05."
+    },
+    {
+     "t": 1390,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "23:10",
+     "text": "Line said at 23:10."
+    },
+    {
+     "t": 1395,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "23:15",
+     "text": "Line said at 23:15."
+    },
+    {
+     "t": 1400,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "23:20",
+     "text": "Line said at 23:20."
+    },
+    {
+     "t": 1405,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "23:25",
+     "text": "Line said at 23:25."
+    },
+    {
+     "t": 1410,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "23:30",
+     "text": "Line said at 23:30."
+    },
+    {
+     "t": 1415,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "23:35",
+     "text": "Line said at 23:35."
+    },
+    {
+     "t": 1420,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "23:40",
+     "text": "Line said at 23:40."
+    },
+    {
+     "t": 1425,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "23:45",
+     "text": "Line said at 23:45."
+    },
+    {
+     "t": 1430,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "23:50",
+     "text": "Line said at 23:50."
+    },
+    {
+     "t": 1435,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "23:55",
+     "text": "Line said at 23:55."
+    },
+    {
+     "t": 1440,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "24:00",
+     "text": "Line said at 24:00."
+    },
+    {
+     "t": 1445,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "24:05",
+     "text": "Line said at 24:05."
+    },
+    {
+     "t": 1450,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "24:10",
+     "text": "Line said at 24:10."
+    },
+    {
+     "t": 1455,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "24:15",
+     "text": "Line said at 24:15."
+    },
+    {
+     "t": 1460,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "24:20",
+     "text": "Line said at 24:20."
+    },
+    {
+     "t": 1465,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "24:25",
+     "text": "Line said at 24:25."
+    },
+    {
+     "t": 1470,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "24:30",
+     "text": "Line said at 24:30."
+    },
+    {
+     "t": 1475,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "24:35",
+     "text": "Line said at 24:35."
+    },
+    {
+     "t": 1480,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "24:40",
+     "text": "Line said at 24:40."
+    },
+    {
+     "t": 1485,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "24:45",
+     "text": "Line said at 24:45."
+    },
+    {
+     "t": 1490,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "24:50",
+     "text": "Line said at 24:50."
+    },
+    {
+     "t": 1495,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "24:55",
+     "text": "Line said at 24:55."
+    },
+    {
+     "t": 1500,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "25:00",
+     "text": "Line said at 25:00."
+    },
+    {
+     "t": 1505,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "25:05",
+     "text": "Line said at 25:05."
+    },
+    {
+     "t": 1510,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "25:10",
+     "text": "Line said at 25:10."
+    },
+    {
+     "t": 1515,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "25:15",
+     "text": "Line said at 25:15."
+    },
+    {
+     "t": 1520,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "25:20",
+     "text": "Line said at 25:20."
+    },
+    {
+     "t": 1525,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "25:25",
+     "text": "Line said at 25:25."
+    },
+    {
+     "t": 1530,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "25:30",
+     "text": "Line said at 25:30."
+    },
+    {
+     "t": 1535,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "25:35",
+     "text": "Line said at 25:35."
+    },
+    {
+     "t": 1540,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "25:40",
+     "text": "Line said at 25:40."
+    },
+    {
+     "t": 1545,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "25:45",
+     "text": "Line said at 25:45."
+    },
+    {
+     "t": 1550,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "25:50",
+     "text": "Line said at 25:50."
+    },
+    {
+     "t": 1555,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "25:55",
+     "text": "Line said at 25:55."
+    },
+    {
+     "t": 1560,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "26:00",
+     "text": "Line said at 26:00."
+    },
+    {
+     "t": 1565,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "26:05",
+     "text": "Line said at 26:05."
+    },
+    {
+     "t": 1570,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "26:10",
+     "text": "Line said at 26:10."
+    },
+    {
+     "t": 1575,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "26:15",
+     "text": "Line said at 26:15."
+    },
+    {
+     "t": 1580,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "26:20",
+     "text": "Line said at 26:20."
+    },
+    {
+     "t": 1585,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "26:25",
+     "text": "Line said at 26:25."
+    },
+    {
+     "t": 1590,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "26:30",
+     "text": "Line said at 26:30."
+    },
+    {
+     "t": 1595,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "26:35",
+     "text": "Line said at 26:35."
+    },
+    {
+     "t": 1600,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "26:40",
+     "text": "Line said at 26:40."
+    },
+    {
+     "t": 1605,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "26:45",
+     "text": "Line said at 26:45."
+    },
+    {
+     "t": 1610,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "26:50",
+     "text": "Line said at 26:50."
+    },
+    {
+     "t": 1615,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "26:55",
+     "text": "Line said at 26:55."
+    },
+    {
+     "t": 1620,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "27:00",
+     "text": "Line said at 27:00."
+    },
+    {
+     "t": 1625,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "27:05",
+     "text": "Line said at 27:05."
+    },
+    {
+     "t": 1630,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "27:10",
+     "text": "Line said at 27:10."
+    },
+    {
+     "t": 1635,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "27:15",
+     "text": "Line said at 27:15."
+    },
+    {
+     "t": 1640,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "27:20",
+     "text": "Line said at 27:20."
+    },
+    {
+     "t": 1645,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "27:25",
+     "text": "Line said at 27:25."
+    },
+    {
+     "t": 1650,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "27:30",
+     "text": "Line said at 27:30."
+    },
+    {
+     "t": 1655,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "27:35",
+     "text": "Line said at 27:35."
+    },
+    {
+     "t": 1660,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "27:40",
+     "text": "Line said at 27:40."
+    },
+    {
+     "t": 1665,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "27:45",
+     "text": "Line said at 27:45."
+    },
+    {
+     "t": 1670,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "27:50",
+     "text": "Line said at 27:50."
+    },
+    {
+     "t": 1675,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "27:55",
+     "text": "Line said at 27:55."
+    },
+    {
+     "t": 1680,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "28:00",
+     "text": "Line said at 28:00."
+    },
+    {
+     "t": 1685,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "28:05",
+     "text": "Line said at 28:05."
+    },
+    {
+     "t": 1690,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "28:10",
+     "text": "Line said at 28:10."
+    },
+    {
+     "t": 1695,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "28:15",
+     "text": "Line said at 28:15."
+    },
+    {
+     "t": 1700,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "28:20",
+     "text": "Line said at 28:20."
+    },
+    {
+     "t": 1705,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "28:25",
+     "text": "Line said at 28:25."
+    },
+    {
+     "t": 1710,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "28:30",
+     "text": "Line said at 28:30."
+    },
+    {
+     "t": 1715,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "28:35",
+     "text": "Line said at 28:35."
+    },
+    {
+     "t": 1720,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "28:40",
+     "text": "Line said at 28:40."
+    },
+    {
+     "t": 1725,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "28:45",
+     "text": "Line said at 28:45."
+    },
+    {
+     "t": 1730,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "28:50",
+     "text": "Line said at 28:50."
+    },
+    {
+     "t": 1735,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "28:55",
+     "text": "Line said at 28:55."
+    },
+    {
+     "t": 1740,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "29:00",
+     "text": "Line said at 29:00."
+    },
+    {
+     "t": 1745,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "29:05",
+     "text": "Line said at 29:05."
+    },
+    {
+     "t": 1750,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "29:10",
+     "text": "Line said at 29:10."
+    },
+    {
+     "t": 1755,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "29:15",
+     "text": "Line said at 29:15."
+    },
+    {
+     "t": 1760,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "29:20",
+     "text": "Line said at 29:20."
+    },
+    {
+     "t": 1765,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "29:25",
+     "text": "Line said at 29:25."
+    },
+    {
+     "t": 1770,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "29:30",
+     "text": "Line said at 29:30."
+    },
+    {
+     "t": 1775,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "29:35",
+     "text": "Line said at 29:35."
+    },
+    {
+     "t": 1780,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "29:40",
+     "text": "Line said at 29:40."
+    },
+    {
+     "t": 1785,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "29:45",
+     "text": "Line said at 29:45."
+    },
+    {
+     "t": 1790,
+     "who": "Dee",
+     "who_verified": true,
+     "at": "29:50",
+     "text": "Line said at 29:50."
+    },
+    {
+     "t": 1795,
+     "who": "Elena",
+     "who_verified": true,
+     "at": "29:55",
+     "text": "Line said at 29:55."
+    }
+   ]
+  }
+ },
+ "heard": [
+  {
+   "name": "Dee",
+   "seconds": 60,
+   "spans": [
+    [
+     0,
+     60
+    ]
+   ]
+  },
+  {
+   "name": "Elena",
+   "seconds": 60,
+   "spans": [
+    [
+     60,
+     120
+    ]
+   ]
+  }
+ ],
+ "lines": [
+  {
+   "t": 0,
+   "who": "Dee",
+   "who_verified": true,
+   "at": "0:00",
+   "text": "Line said at 0:00."
+  },
+  {
+   "t": 5,
+   "who": "Elena",
+   "who_verified": true,
+   "at": "0:05",
+   "text": "Line said at 0:05."
+  },
+  {
+   "t": 10,
+   "who": "Dee",
+   "who_verified": true,
+   "at": "0:10",
+   "text": "Line said at 0:10."
+  },
+  {
+   "t": 15,
+   "who": "Elena",
+   "who_verified": true,
+   "at": "0:15",
+   "text": "Line said at 0:15."
+  },
+  {
+   "t": 20,
+   "who": "Dee",
+   "who_verified": true,
+   "at": "0:20",
+   "text": "Line said at 0:20."
+  },
+  {
+   "t": 25,
+   "who": "Elena",
+   "who_verified": true,
+   "at": "0:25",
+   "text": "Line said at 0:25."
+  },
+  {
+   "t": 30,
+   "who": "Dee",
+   "who_verified": true,
+   "at": "0:30",
+   "text": "Line said at 0:30."
+  },
+  {
+   "t": 35,
+   "who": "Elena",
+   "who_verified": true,
+   "at": "0:35",
+   "text": "Line said at 0:35."
+  },
+  {
+   "t": 40,
+   "who": "Dee",
+   "who_verified": true,
+   "at": "0:40",
+   "text": "Line said at 0:40."
+  },
+  {
+   "t": 45,
+   "who": "Elena",
+   "who_verified": true,
+   "at": "0:45",
+   "text": "Line said at 0:45."
+  },
+  {
+   "t": 50,
+   "who": "Dee",
+   "who_verified": true,
+   "at": "0:50",
+   "text": "Line said at 0:50."
+  },
+  {
+   "t": 55,
+   "who": "Elena",
+   "who_verified": true,
+   "at": "0:55",
+   "text": "Line said at 0:55."
+  },
+  {
+   "t": 60,
+   "who": "Dee",
+   "who_verified": true,
+   "at": "1:00",
+   "text": "Line said at 1:00."
+  },
+  {
+   "t": 65,
+   "who": "Elena",
+   "who_verified": true,
+   "at": "1:05",
+   "text": "Line said at 1:05."
+  },
+  {
+   "t": 70,
+   "who": "Dee",
+   "who_verified": true,
+   "at": "1:10",
+   "text": "Line said at 1:10."
+  },
+  {
+   "t": 75,
+   "who": "Elena",
+   "who_verified": true,
+   "at": "1:15",
+   "text": "Line said at 1:15."
+  },
+  {
+   "t": 80,
+   "who": "Dee",
+   "who_verified": true,
+   "at": "1:20",
+   "text": "Line said at 1:20."
+  },
+  {
+   "t": 85,
+   "who": "Elena",
+   "who_verified": true,
+   "at": "1:25",
+   "text": "Line said at 1:25."
+  },
+  {
+   "t": 90,
+   "who": "Dee",
+   "who_verified": true,
+   "at": "1:30",
+   "text": "Line said at 1:30."
+  },
+  {
+   "t": 95,
+   "who": "Elena",
+   "who_verified": true,
+   "at": "1:35",
+   "text": "Line said at 1:35."
+  },
+  {
+   "t": 100,
+   "who": "Dee",
+   "who_verified": true,
+   "at": "1:40",
+   "text": "Line said at 1:40."
+  },
+  {
+   "t": 105,
+   "who": "Elena",
+   "who_verified": true,
+   "at": "1:45",
+   "text": "Line said at 1:45."
+  },
+  {
+   "t": 110,
+   "who": "Dee",
+   "who_verified": true,
+   "at": "1:50",
+   "text": "Line said at 1:50."
+  },
+  {
+   "t": 115,
+   "who": "Elena",
+   "who_verified": true,
+   "at": "1:55",
+   "text": "Line said at 1:55."
+  }
+ ]
+}

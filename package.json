@@ -1,0 +1,53 @@
+{
+  "name": "showdone",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit",
+    "test:time": "node --experimental-strip-types --no-warnings test/time.mjs",
+    "test:moments": "node --experimental-strip-types --no-warnings test/moments.mjs",
+    "test:traits": "node --experimental-strip-types --no-warnings test/traits.mjs",
+    "test:presence": "node --experimental-strip-types --no-warnings test/presence.mjs",
+    "test:store": "node --experimental-strip-types --no-warnings test/store.mjs",
+    "test:player": "node --experimental-strip-types --no-warnings test/player.mjs",
+    "test:follow": "node --experimental-strip-types --no-warnings test/follow.mjs",
+    "test:layout": "node --experimental-strip-types --no-warnings test/layout.mjs",
+    "test:playback": "node --experimental-strip-types --no-warnings test/playback.mjs",
+    "test:timeline": "node --experimental-strip-types --no-warnings test/timeline.mjs",
+    "test:adding": "node --experimental-strip-types --no-warnings test/adding.mjs",
+    "test:waveform": "node --experimental-strip-types --no-warnings test/waveform.mjs",
+    "test:document": "node --experimental-strip-types --no-warnings test/document.mjs",
+    "test": "npm run test:time && npm run test:bookmarks && npm run test:moments && npm run test:traits && npm run test:presence && npm run test:store && npm run test:player && npm run test:follow && npm run test:layout && npm run test:playback && npm run test:timeline && npm run test:adding && npm run test:waveform && npm run test:document && npm run test:origin && npm run test:db && npm run test:names && npm run test:session",
+    "build:test": "NEXT_DIST_DIR=.next-test SHOWDONE_MEDIA_ORIGIN=https://media.showtest.example next build",
+    "test:browser": "node test/browser.mjs",
+    "test:origin": "node --experimental-strip-types --no-warnings test/origin.mjs",
+    "test:db": "node --experimental-strip-types --no-warnings test/db.mjs",
+    "test:bookmarks": "node --experimental-strip-types --no-warnings test/bookmarks.mjs",
+    "test:names": "node test/names.mjs",
+    "test:session": "node --experimental-strip-types --no-warnings test/session.mjs"
+  },
+  "dependencies": {
+    "ffmpeg-static": "5.3.0",
+    "next": "15.5.31",
+    "pg": "^8.23.1",
+    "react": "19.1.1",
+    "react-dom": "19.1.1"
+  },
+  "devDependencies": {
+    "@types/node": "22.10.2",
+    "@types/pg": "^8.23.1",
+    "@types/react": "19.0.2",
+    "@types/react-dom": "19.0.2",
+    "playwright": "^1.63.0",
+    "typescript": "5.7.2"
+  },
+  "overrides": {
+    "postcss": "^8.5.23",
+    "sharp": "^0.35.0"
+  },
+  "allowScripts": {
+    "ffmpeg-static@5.3.0": true
+  }
+}

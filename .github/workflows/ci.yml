@@ -1,0 +1,63 @@
+name: ci
+
+on:
+  pull_request:
+    paths-ignore: ["**.md"]
+  workflow_dispatch:
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    # the rundown's database checks run against a real Postgres
+    services:
+      postgres:
+        image: postgres:17-alpine
+        env:
+          POSTGRES_USER: showdone
+          POSTGRES_PASSWORD: showdone
+          POSTGRES_DB: showdone
+        ports: ["5432:5432"]
+        options: >-
+          --health-cmd "pg_isready -U showdone" --health-interval 5s
+          --health-timeout 3s --health-retries 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v6
+        with:
+          node-version: "24"
+          cache: npm
+      - name: Typecheck, the pure suites, and the build
+        env:
+          NEXT_TELEMETRY_DISABLED: "1"
+          SHOWDONE_TEST_DATABASE_URL: postgresql://showdone:showdone@localhost:5432/showdone
+        # scripts stay off, but for the one package whose binary the waveform needs
+        run: npm ci --ignore-scripts && npm rebuild ffmpeg-static && npm run typecheck && npm test && npm run build
+      - name: npm audit
+        run: npm audit --audit-level=high
+
+  secrets:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      # A shallow clone would give the history scan one commit to read.
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+      - name: Install gitleaks
+        env:
+          GITLEAKS_VERSION: 8.30.1
+          GITLEAKS_SHA256: 551f6fc83ea457d62a0d98237cbad105af8d557003051f41f3e7ca7b3f2470eb
+        run: |
+          curl -fsSL -o "$RUNNER_TEMP/gitleaks.tar.gz" \
+            "https://github.com/gitleaks/gitleaks/releases/download/v$GITLEAKS_VERSION/gitleaks_${GITLEAKS_VERSION}_linux_x64.tar.gz"
+          echo "$GITLEAKS_SHA256  $RUNNER_TEMP/gitleaks.tar.gz" | sha256sum -c -
+          tar -xzf "$RUNNER_TEMP/gitleaks.tar.gz" -C "$RUNNER_TEMP" gitleaks
+      - name: gitleaks
+        run: |
+          "$RUNNER_TEMP/gitleaks" git . --redact --exit-code 1
+          "$RUNNER_TEMP/gitleaks" dir . --redact --exit-code 1

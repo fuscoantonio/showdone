@@ -1,0 +1,97 @@
+{
+ "external_id": "samplevid01",
+ "status": "ready",
+ "moments": [
+  {
+   "ref": "samplevid01@410",
+   "trait": "dramatic",
+   "start": 410,
+   "end": 445,
+   "heat": 4,
+   "why": "Names the visitor's trade from the mud on a boot.",
+   "quote": "You have come by cart, and through red clay.",
+   "who": "Holmes",
+   "signals": [
+    "said"
+   ],
+   "learned": false,
+   "version": 3
+  },
+  {
+   "ref": "samplevid01@555",
+   "trait": "dramatic",
+   "start": 555,
+   "end": 585,
+   "heat": 3,
+   "why": "Accuses the wrong man in front of everyone.",
+   "quote": "It was you, sir, and nobody else.",
+   "who": "Holmes",
+   "signals": [
+    "said"
+   ],
+   "learned": false,
+   "version": 3
+  },
+  {
+   "ref": "samplevid01@800",
+   "trait": "dramatic",
+   "start": 800,
+   "end": 835,
+   "heat": 3,
+   "why": "The hidden letter comes out of the picture frame.",
+   "quote": "It has been on the wall the whole time.",
+   "who": "Holmes",
+   "signals": [
+    "said",
+    "picture"
+   ],
+   "learned": false,
+   "version": 3
+  },
+  {
+   "ref": "samplevid01@1000",
+   "trait": "wry",
+   "start": 1000,
+   "end": 1050,
+   "heat": 4,
+   "why": "The inspector congratulates himself while the thief walks past.",
+   "quote": "Nothing gets by me, look at that door.",
+   "who": "Holmes",
+   "signals": [
+    "picture",
+    "said"
+   ],
+   "learned": false,
+   "version": 3
+  },
+  {
+   "ref": "samplevid01@2050",
+   "trait": "dramatic",
+   "start": 2050,
+   "end": 2080,
+   "heat": 5,
+   "why": "The confession, all at once.",
+   "quote": "I did it, and I would do it again.",
+   "who": "Holmes",
+   "signals": [
+    "said",
+    "sound"
+   ],
+   "learned": true,
+   "version": 3
+  },
+  {
+   "ref": "samplevid01@bad",
+   "trait": "dramatic",
+   "start": 900,
+   "end": 880,
+   "heat": 2,
+   "why": "Ends before it starts: the parser must drop it.",
+   "quote": "",
+   "who": null,
+   "signals": [],
+   "learned": false,
+   "version": 3
+  }
+ ]
+}
