@@ -1,10 +1,11 @@
 # Showdone
 
-Showdone is where a show's team works through its recordings before the show:
-find the moment, check who said it, save it, and put it in order for the show
-doc. It is a web app built on
-[promythium](https://github.com/fuscoantonio/promythium), which does the
-listening and the looking; Showdone keeps what the team makes of it.
+Showdone is where a show's team works through its material before the show:
+videos, sound files, documents and pictures. Find the moment or the passage,
+check who said it, save it, and put it in order for the show doc. It is a web
+app built on [promythium](https://github.com/fuscoantonio/promythium), which
+does the listening, the looking and the reading; Showdone keeps what the team
+makes of it.
 
 ![Reviewing a recording: the player, a timeline of what was found, the transcript and the findings](docs/review.jpg)
 
@@ -12,14 +13,28 @@ listening and the looking; Showdone keeps what the team makes of it.
 |---|---|---|
 | ![Bookmarks, with their quotes](docs/bookmarks.jpg) | ![A docket: clips in order, with notes](docs/docket.jpg) | ![Traits, in the team's own words](docs/traits.jpg) |
 
+| A sound file | A document | A picture |
+|---|---|---|
+| ![A sound file: its waveform, shaded by who is talking, above the transcript](docs/audio.jpg) | ![A PDF, page by page, with a search inside it](docs/document.jpg) | ![A picture of a telegram, with its text read and searched](docs/image.jpg) |
+
 The pictures are an example, made with an episode of the 1954 *Sherlock Holmes*
-television series, which is in the public domain.
+television series, which is in the public domain. The document and the telegram
+were written for the example.
+
+## What it takes
+
+| | files | what you review |
+|---|---|---|
+| **Video** | a YouTube link, or mp4, mkv, webm, mov, m4v | the player, who is talking and when, the transcript |
+| **Sound** | mp3, m4a, wav, flac, ogg, opus, aac | the waveform, who is talking and when, the transcript |
+| **Documents** | pdf, txt, md | the pages and their text; a scanned page is read from its picture |
+| **Pictures** | jpg, jpeg, png, webp | the picture and the text in it. What the picture shows is not described |
 
 ## What it does
 
 | | |
 |---|---|
-| **Library** | every recording and document of the workspace, in collections. Add a YouTube link or upload a file, choose what should be done with it, and see its cost before it runs |
+| **Library** | everything in the workspace, in collections. Add a YouTube link or upload a file, choose what should be done with it, and see its cost before it runs |
 | **Review a recording** | the player, a timeline of who is talking and when, the transcript following along, search inside the recording, and the waveform of a sound file |
 | **Traits** | what your team looks for, in your own words ("awkward silence", "a promise with a date"). promythium proposes the moments that carry each one, with a quote and a reason; you keep or set aside |
 | **Documents** | a PDF, a text file or a picture with its text read, page by page, searched and reviewed the same way |
