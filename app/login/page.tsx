@@ -4,7 +4,7 @@ import { Mark } from "@/components/Icons";
 
 export const metadata = { title: "Sign in" };
 
-/* the team's shared password; a plain form, so it works before any script loads */
+/* the shared password; a plain form, so it works before any script loads */
 export default async function Login({ searchParams }: { searchParams: Promise<Record<string, string | undefined>> }) {
   const sp = await searchParams;
   const said = sp.wait ? "Too many tries. Wait a few minutes and try again."

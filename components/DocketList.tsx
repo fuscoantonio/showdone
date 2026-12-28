@@ -20,7 +20,7 @@ const SORTS: { id: DocketSort; label: string }[] = [
 ];
 
 /* Dockets laid out like the bookmarks: search and order on the left,
-   a grid or a list on the right, a page at a time (a team makes
+   a grid or a list on the right, a page at a time (people make
    hundreds), a ⋯ each, and Select for deleting several. */
 export function DocketList() {
   const { typed, setTyped, q, limit, setLimit } = useSearch(PAGE);

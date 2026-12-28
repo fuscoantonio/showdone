@@ -1,17 +1,20 @@
 # Showdone
 
-Showdone is where a show's team works through its material before the show:
-videos, sound files, documents and pictures. Find the moment or the passage,
-check who said it, save it, and put it in order for the show doc. It is a web
-app built on [promythium](https://github.com/fuscoantonio/promythium), which
-does the listening, the looking and the reading; Showdone keeps what the team
-makes of it.
+Showdone finds what matters in videos, sound files, documents and pictures, and
+helps you keep it. Say what you are looking for in your own words: it points at
+the places that carry it, each with a quote and a link to the exact second or
+page. Read along with the transcript, see who is talking, search inside, save
+what counts and put it in order.
+
+It is a web app built on
+[promythium](https://github.com/fuscoantonio/promythium), which does the
+listening, the looking and the reading; Showdone keeps what you make of it.
 
 ![Reviewing a recording: the player, a timeline of what was found, the transcript and the findings](docs/review.jpg)
 
 | | | |
 |---|---|---|
-| ![Bookmarks, with their quotes](docs/bookmarks.jpg) | ![A docket: clips in order, with notes](docs/docket.jpg) | ![Traits, in the team's own words](docs/traits.jpg) |
+| ![Bookmarks, with their quotes](docs/bookmarks.jpg) | ![A docket: clips in order, with notes](docs/docket.jpg) | ![Traits, in your own words](docs/traits.jpg) |
 
 | A sound file | A document | A picture |
 |---|---|---|
@@ -36,10 +39,10 @@ were written for the example.
 |---|---|
 | **Library** | everything in the workspace, in collections. Add a YouTube link or upload a file, choose what should be done with it, and see its cost before it runs |
 | **Review a recording** | the player, a timeline of who is talking and when, the transcript following along, search inside the recording, and the waveform of a sound file |
-| **Traits** | what your team looks for, in your own words ("awkward silence", "a promise with a date"). promythium proposes the moments that carry each one, with a quote and a reason; you keep or set aside |
+| **Traits** | what you look for, in your own words ("awkward silence", "a promise with a date"). promythium proposes the moments that carry each one, with a quote and a reason; you keep or set aside |
 | **Documents** | a PDF, a text file or a picture with its text read, page by page, searched and reviewed the same way |
-| **Bookmarks** | the moments and passages the team saved, searchable across everything |
-| **Dockets** | a show's list of bookmarks, in order, copied into the show doc with their quotes and links |
+| **Bookmarks** | the moments and passages you saved, searchable across everything |
+| **Dockets** | a list of bookmarks in the order you want, with notes, copied into any document with their quotes and links |
 
 ## Run it
 
@@ -81,9 +84,9 @@ imports it.
 |---|---|---|
 | `SHOWDONE_API` | **required** | the promythium service's address, such as `https://promythium.example.org` |
 | `SHOWDONE_WORKSPACE` | **required** | the workspace slug Showdone works in |
-| `SHOWDONE_PASSWORD` | **required** | the team's shared password. Every page and route asks for it once; a session lasts 30 days, and changing it signs everyone out |
+| `SHOWDONE_PASSWORD` | **required** | the shared password. Every page and route asks for it once; a session lasts 30 days, and changing it signs everyone out |
 | `SHOWDONE_MEDIA_ORIGIN` | none | where recordings play from when promythium keeps them in object storage (the signed links' origin, such as `https://*.r2.cloudflarestorage.com`), allowed by the page's `media-src`. Not needed when promythium keeps them on its own disk: they play through Showdone. Read at **build** time: the headers are baked into the build, so set it for `npm run build` |
-| `SHOWDONE_DATABASE_URL` | **required for bookmarks and dockets** | Showdone's own Postgres database, such as `postgresql://showdone:…@db:5432/showdone`. It holds the team's traits, bookmarks, dockets, the findings set aside and the recordings' waveforms. Showdone creates and upgrades its tables when it starts; several instances take turns |
+| `SHOWDONE_DATABASE_URL` | **required for bookmarks and dockets** | Showdone's own Postgres database, such as `postgresql://showdone:…@db:5432/showdone`. It holds your traits, bookmarks, dockets, the findings set aside and the recordings' waveforms. Showdone creates and upgrades its tables when it starts; several instances take turns |
 | `SHOWDONE_WRITE_KEY` | none | the workspace's write key, for adding, editing and collections. Minted by the operator with `POST /api/workspaces/{slug}/write-key`. Without it Showdone is read-only |
 | `APP_NAME` | none | the name people see, in the top bar and the tab titles. Without it the top bar shows only the mark and a tab only its page. The code holds no name of its own: `npm test` fails if one is written into it |
 | `SHOWDONE_FFMPEG` | the one installed with the app | the ffmpeg that draws a recording's waveform from its sound (made once, kept in the database). `npm install` fetches one for the platform; set this to use another |
@@ -132,7 +135,7 @@ recording it plays is `test/fixtures/clip.webm`, made by
 `PLAYWRIGHT_CHROMIUM` overrides the browser's path, and
 `SHOWDONE_PLAYER_SHOT=path.png` saves a screenshot of the player playing.
 `SHOWDONE_CHECKS=sound,layout` runs only those sections (`start`, `player`,
-`sound`, `playback`, `layout`, `review`, `bookmarks`, `library`, `traits`): a
+`sound`, `document`, `playback`, `layout`, `review`, `bookmarks`, `library`, `traits`): a
 few seconds for most, where the whole run takes about three minutes. Each
 section runs on its own, but only the whole run is the gate.
 

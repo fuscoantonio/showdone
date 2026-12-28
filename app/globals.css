@@ -460,6 +460,8 @@ a.row:hover { color: var(--ink); border-color: var(--edge); }
   .split .review-main.block > .timeline { min-height: var(--tl); margin-top: 0; }
   .split .review-main:not(.block) > .timeline { max-height: var(--tl-max, none); flex: none; }
   .split .beside.block > .timeline { align-self: stretch; }
+  /* a short waveform leaves room the lanes would only swell into; the handle still makes it taller */
+  .split .beside.block:has(.screen.sound) > .timeline { max-height: max(var(--tl), 360px); }
   .split .review-main.block:not(.beside) > .timeline { flex: 1 0 var(--tl); }
   .split .beside > .transcript { grid-column: 3; grid-row: 1 / 4; min-height: 0; }
   .split .beside > .tx-divider { grid-column: 2; grid-row: 1 / 4; }

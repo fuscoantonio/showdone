@@ -4,7 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import type { DocketSummary } from "@/lib/bookmarks";
 import { useDockets, useLast } from "./stores";
 
-/* How many dockets a picker shows at most. A team makes one a show, so there
+/* How many dockets a picker shows at most. People keep making new ones, so there
    are hundreds: the picker searches them, and never lists them all. */
 const SHOWN = 6;
 

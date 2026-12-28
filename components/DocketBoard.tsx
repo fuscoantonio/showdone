@@ -11,8 +11,8 @@ import { Menu } from "./Menu";
 import { act, useLast, useSaveError, useSlice } from "./stores";
 import { Arrow, Check, Close, Copy, FindField, Play, Plus } from "./Icons";
 
-/* One docket: its clips in show order, each with this show's note and,
-   if trimmed for the show, its own bounds. Editing here never changes the
+/* One docket: its clips in order, each with this docket's note and,
+   if trimmed for it, its own bounds. Editing here never changes the
    bookmark itself, which other dockets may use. */
 export function DocketBoard({ docketKey }: { docketKey: string }) {
   const state = useSlice({ docket: docketKey });
