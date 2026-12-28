@@ -13,7 +13,7 @@ export function password(): string | null {
   const p = process.env.SHOWDONE_PASSWORD ?? "";
   return p ? p : null;
 }
-export const NO_PASSWORD = "SHOWDONE_PASSWORD is not set: the app lets no one in without the team's shared password";
+export const NO_PASSWORD = "SHOWDONE_PASSWORD is not set: the app lets no one in without the shared password";
 
 async function mac(secret: string, text: string): Promise<string> {
   const key = await crypto.subtle.importKey("raw", enc.encode(`session:${secret}`), { name: "HMAC", hash: "SHA-256" }, false, ["sign"]);

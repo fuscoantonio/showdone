@@ -2,11 +2,11 @@
 
 Open an issue before a large change: what you need, and why it belongs here.
 
-- **Any show, any team.** Nothing about one show or one deployment goes in the
-  code. A missing required setting is an error that names it.
+- **Any subject, any use.** Nothing about one library or one deployment goes in
+  the code. A missing required setting is an error that names it.
 - **What the models find comes from
   [promythium](https://github.com/fuscoantonio/promythium).** Showdone asks its
-  API and keeps only what the team makes: traits, bookmarks, dockets.
+  API and keeps only what you make of it: traits, bookmarks, dockets.
 - **No credential reaches a browser.** The API client and the database are read
   on the server only, and the build fails if a page imports them.
 - **The product's name is not in the code**: it comes from `APP_NAME`, and a

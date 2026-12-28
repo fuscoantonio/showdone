@@ -651,7 +651,7 @@ try {
 
   if (on("sound")) {
   {
-    /* sound alone: its waveform where a picture would be, the transcript under it as the main thing to read */
+    /* sound alone: its waveform where a picture would be, the transcript beside it as with a picture */
     /* made by the app and kept: here as one it made before, since the fake store is out of ffmpeg's reach */
     await dbAdmin.query(`INSERT INTO ${T("waveform")} (workspace, external_id, per_s, peaks) VALUES ($1, $2, 10, $3)
                          ON CONFLICT (workspace, external_id) DO UPDATE SET peaks = $3`, [WS, SOUND_ID, SOUND.peaks]);
@@ -662,9 +662,9 @@ try {
       [await s.locator(".player .screen.sound .waveform canvas").count(), await s.locator('.waveform[data-made="yes"]').count(),
        api.waveforms.length, await s.locator(".player video").evaluate((v) => getComputedStyle(v).display)],
       [1, 1, 0, "none"]);
-    check("sound alone: the transcript sits under the sound even where a picture's would sit beside it, and no picture size is offered",
-      [await s.locator(".review-main.beside").count(), await s.locator(".review-main .transcript").count(), await s.locator(".vhandle").count()],
-      [0, 1, 0]);
+    check("sound alone: the transcript sits beside the sound as it does beside a picture, and no picture size is offered",
+      [await s.locator(".review-main.beside").count(), await s.locator(".review-main .transcript").count(), await s.locator(".vhandle:not(.tl-handle)").count()],
+      [1, 1, 0]);
     const drawn = await s.locator(".waveform canvas").evaluate((c) => {
       const g = c.getContext("2d"), w = c.width, h = c.height;
       const tall = (x) => { let n = 0; for (let y = 0; y < h; y++) if (g.getImageData(x, y, 1, 1).data[3] > 0) n++; return n; };
@@ -1395,7 +1395,7 @@ try {
       const col = document.querySelector(".review-main").getBoundingClientRect();
       const vid = document.querySelector(".player > .screen").getBoundingClientRect();
       const tx = document.querySelector(".review-main > .transcript").getBoundingClientRect();
-      return { held: vid.width < col.width - 300, beside: tx.left >= vid.right && tx.top < vid.bottom, onScreen: tx.top < window.innerHeight };
+      return { held: vid.width < col.width - 300, beside: (tx.left >= vid.right || tx.right <= vid.left) && tx.top < vid.bottom, onScreen: tx.top < window.innerHeight };
     });
     check("a video held down by the height has the transcript beside it, on screen", lay, { held: true, beside: true, onScreen: true });
     await w.context().close();
@@ -1411,16 +1411,16 @@ try {
       const d = x(".body > .divider"), m = x(".moments"), r = x(".review-main");
       return { order, dividerBetween: (d > Math.min(m, r)) && (d < Math.max(m, r)) };
     });
-    check("by default: video, transcript, moments", await where(), { order: ["video", "transcript", "moments"], dividerBetween: true });
+    check("by default: transcript, video, moments", await where(), { order: ["transcript", "video", "moments"], dividerBetween: true });
     await g.click(".layout-menu > button");
     const offered = await g.$$eval(".layout-choice", (bs) => bs.map((b) => [b.getAttribute("aria-label"), b.getAttribute("aria-checked")]));
     if (SHOT) await g.screenshot({ path: SHOT.replace(/\.png$/, "-layout-menu.png") });
-    check("the menu offers four, today's checked", offered, [["Player · Transcript · Findings", "true"], ["Transcript · Player · Findings", "false"],
+    check("the menu offers four, the default checked", offered, [["Transcript · Player · Findings", "true"], ["Player · Transcript · Findings", "false"],
       ["Findings · Player · Transcript", "false"], ["Findings · Transcript · Player", "false"]]);
-    await g.click('.layout-choice[aria-label="Transcript · Player · Findings"]');
+    await g.click('.layout-choice[aria-label="Player · Transcript · Findings"]');
     await g.waitForTimeout(150);
-    if (SHOT) await g.screenshot({ path: SHOT.replace(/\.png$/, "-transcript-first.png") });
-    check("transcript first", await where(), { order: ["transcript", "video", "moments"], dividerBetween: true });
+    if (SHOT) await g.screenshot({ path: SHOT.replace(/\.png$/, "-player-first.png") });
+    check("player first", await where(), { order: ["video", "transcript", "moments"], dividerBetween: true });
     check("choosing closes the menu", await g.locator(".layout-choices").count(), 0);
     await g.click(".layout-menu > button");
     await g.click('.layout-choice[aria-label="Findings · Player · Transcript"]');
@@ -1449,6 +1449,8 @@ try {
   /* A tall window, so the width limits the picture and a closed panel visibly grows it. */
   {
     const k = await open("/v/clipvideo01", { width: 1600, height: 1400 });
+    await k.evaluate(() => localStorage.setItem("arrangement.v1", "vtm"));
+    await k.reload({ waitUntil: "load" });
     await metadata(k);
     await k.waitForTimeout(300);
     const sz = () => k.evaluate(() => {

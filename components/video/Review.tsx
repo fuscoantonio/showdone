@@ -36,7 +36,7 @@ export type ReviewProps = {
   cover: string | null;
   frameStep: number;
   linkAt: string | null;
-  /* sound alone: its waveform across the top, the transcript as the main thing to read */
+  /* sound alone: its waveform stands where a picture would */
   sound: { perS: number } | null;
   answer: MomentTraits | null;
   traits: Trait[];
@@ -314,7 +314,7 @@ export function Review(p: ReviewProps) {
   const [tlCap, setTlCap] = useState(Number.POSITIVE_INFINITY);
   /* with the transcript under the video, the most the timeline may take before it scrolls inside itself */
   const [tlMax, setTlMax] = useState<number | null>(null);
-  const side = !p.sound && panels.transcript && colW > 0 && beside(colW, sizes.tx);
+  const side = panels.transcript && colW > 0 && beside(colW, sizes.tx);
   const fill = side || !panels.transcript;
   const block = fill && panels.timeline;
   const now = useRef({ pct: sizes.video, tx: sizes.tx, side, fill, block, tl: sizes.tl });

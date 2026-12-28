@@ -1,5 +1,5 @@
 /* Bookmarks and dockets. A bookmark is a range on one content and where
-   it came from; a docket is a named list for a show that points at bookmarks.
+   it came from; a docket is a named list that points at bookmarks.
    `apply` is the client's copy of what the server does with an operation, so
    a change shows at once; the server's answer then replaces it. Imports name
    the `.ts` file: node runs this module directly in the tests. */
@@ -33,7 +33,7 @@ export type Bookmark = {
 /* a document's bookmark is placed in characters, not seconds */
 export const isText = (b: Pick<Bookmark, "kind">) => b.kind === "finding" || b.kind === "passage";
 
-/* a bookmark's use in one show: its own note and, if trimmed for the show, its own bounds */
+/* a bookmark's use in one docket: its own note and, if trimmed for it, its own bounds */
 export type Entry = { key: string; note: string; start: number | null; end: number | null };
 export type Docket = { key: string; title: string; entries: Entry[] };
 export type State = { bookmarks: Bookmark[]; dockets: Docket[]; aside: Record<string, string[]> };
@@ -218,7 +218,7 @@ export function apply(s: State, o: Op): State {
   }
 }
 
-/* an entry with its bookmark, trimmed for the show where the entry says so */
+/* an entry with its bookmark, trimmed for its docket where the entry says so */
 export function entries(s: State, d: Docket): (Bookmark & { entry: Entry })[] {
   const byKey = new Map(s.bookmarks.map((b) => [b.key, b]));
   return d.entries.flatMap((e) => {

@@ -65,15 +65,15 @@ check("anything but false is open", storedPanels({ transcript: 0, moments: "no" 
 check("the transcript's width is remembered with the sizes", storedSizes({ side: 400, video: 60, tx: 500 }).tx, 500);
 check("and held to its range", storedSizes({ tx: 5000 }).tx, 720);
 
-check("four arrangements, the first today's", ARRANGEMENTS.map((x) => x.id), ["vtm", "tvm", "mvt", "mtv"]);
+check("four arrangements, the player in the middle first", ARRANGEMENTS.map((x) => x.id), ["tvm", "vtm", "mvt", "mtv"]);
 check("each draws its columns left to right", ARRANGEMENTS.map((x) => columns(x).join(" ")),
-  ["video transcript moments", "transcript video moments", "moments video transcript", "moments transcript video"]);
+  ["transcript video moments", "video transcript moments", "moments video transcript", "moments transcript video"]);
 /* the label calls the video's column the player: it plays audio too; the moments' column holds findings */
 check("and its label says the same", ARRANGEMENTS.map((x) => x.label.toLowerCase().split(" · ").join(" ")),
   ARRANGEMENTS.map((x) => columns(x).join(" ").replace("video", "player").replace("moments", "findings")));
 check("a remembered one comes back", storedArrangement("mtv").id, "mtv");
-check("nothing remembered is today's", storedArrangement(null).id, "vtm");
-check("anything else is today's", storedArrangement("sideways").id, "vtm");
+check("nothing remembered is the first", storedArrangement(null).id, "tvm");
+check("anything else is the first", storedArrangement("sideways").id, "tvm");
 // with the panel on the left the divider works the other way round
 check("panel on the left: dragging right widens it", dragSide(380, 1000, 1040, 1400, true), 420);
 check("and dragging left narrows it", dragSide(380, 1000, 960, 1400, true), 340);

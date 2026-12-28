@@ -96,9 +96,10 @@ export function fitVideo(pct: number, column: number, room: number): number {
 }
 
 export type Arrangement = { id: string; label: string; txFirst: boolean; momentsFirst: boolean };
+/* the first is the default */
 export const ARRANGEMENTS: Arrangement[] = [
-  { id: "vtm", label: "Player · Transcript · Findings", txFirst: false, momentsFirst: false },
   { id: "tvm", label: "Transcript · Player · Findings", txFirst: true, momentsFirst: false },
+  { id: "vtm", label: "Player · Transcript · Findings", txFirst: false, momentsFirst: false },
   { id: "mvt", label: "Findings · Player · Transcript", txFirst: false, momentsFirst: true },
   { id: "mtv", label: "Findings · Transcript · Player", txFirst: true, momentsFirst: true },
 ];
